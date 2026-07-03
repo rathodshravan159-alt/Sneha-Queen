@@ -1,0 +1,6 @@
+{
+  "name": "Number Location Tracker",
+  "description": "Trace location metadata from phone numbers, display real-time GPS coordinates, and maintain a historical log of movement paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
